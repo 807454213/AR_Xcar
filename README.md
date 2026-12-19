@@ -4,7 +4,13 @@
 
 杭州电子科技大学「杭电人工智能模型一队」获得 **全国总决赛 A 组第四名（全国一等奖）**。
 
-[查看总决赛成绩](https://gitcode.csdn.net/6aa0e4a11a35784c8420b050.html#font__color7a37abfont_477)（第八项，序号 4） · [查询获奖证书](https://www.smartcar.zone/channels/1108.html)（需输入证书编号）
+<p align="center">
+  <a href="docs/awards/national/team.jpg"><img src="docs/awards/national/team.jpg" width="35%" alt="杭电人工智能模型一队全国总决赛一等奖证书"></a>
+  &nbsp;&nbsp;
+  <a href="docs/awards/national/yang-wenyu.jpg"><img src="docs/awards/national/yang-wenyu.jpg" width="35%" alt="杨文宇全国总决赛一等奖证书"></a>
+</p>
+
+[队伍证书](docs/awards/national/team.jpg) · [杨文宇个人证书](docs/awards/national/yang-wenyu.jpg) · [全部 15 张证书及编号](docs/awards/README.md) · [总决赛成绩表](https://gitcode.csdn.net/6aa0e4a11a35784c8420b050.html#font__color7a37abfont_477)（第八项，序号 4）
 
 ## 项目简介
 
